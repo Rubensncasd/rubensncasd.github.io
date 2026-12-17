@@ -116,6 +116,13 @@ footer strong{color:#fff}
 .stickybar .p{font-family:'Poppins',sans-serif;font-weight:800;font-size:19px}
 .stickybar .p small{display:block;font-family:'Roboto',sans-serif;font-weight:400;font-size:12.5px;color:var(--muted)}
 img.photo{display:block;width:100%;object-fit:cover}
+.teacher-panel{background:linear-gradient(150deg,var(--pink),var(--berry) 60%,var(--berry-dark));border-radius:20px;min-height:320px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:30px 24px;box-shadow:0 16px 34px rgba(126,14,46,.25)}
+.teacher-panel .big{font-family:'Bebas Neue',sans-serif;font-size:84px;letter-spacing:2px;line-height:1;text-shadow:0 4px 18px rgba(0,0,0,.25)}
+.teacher-panel .sub{font-size:16.5px;color:#FFD9E4;margin-top:6px}
+.teacher-panel .mini-stats{display:flex;gap:14px;margin-top:26px}
+.teacher-panel .mini-stats div{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:10px 16px}
+.teacher-panel .mini-stats strong{display:block;font-family:'Poppins',sans-serif;font-size:20px}
+.teacher-panel .mini-stats span{font-size:13px;color:#FFD9E4}
 .hero-img{margin-top:24px;border-radius:18px;height:300px;box-shadow:0 16px 34px rgba(126,14,46,.18);border:4px solid #fff}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .gallery figure{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 6px 18px rgba(62,39,35,.06)}
@@ -160,7 +167,7 @@ img.photo{display:block;width:100%;object-fit:cover}
       <p class="sub">Massas que não solam, recheios firmes, chantininho que não derrete e decoração de vitrine: o método completo de quem vive de confeitaria há 9 anos, para você aprender no seu ritmo e transformar bolo em renda.</p>
       <div class="stars">★★★★★</div>
       <p class="proof"><strong>4,9</strong> de avaliação · <strong>525 avaliações</strong> · <strong>mais de 7.500 alunas</strong> satisfeitas</p>
-      <img class="photo hero-img" src="https://images.pexels.com/photos/7525102/pexels-photo-7525102.jpeg?auto=compress&w=1260&h=750&dpr=1" alt="Confeiteira decorando um bolo com creme em uma cozinha clara" loading="lazy">
+      <img class="photo hero-img" src="https://images.pexels.com/photos/3992365/pexels-photo-3992365.jpeg?auto=compress&w=1260&h=750&dpr=1" alt="Mão confeitando um bolo com o saco de confeitar" loading="lazy">
     </div>
     <div class="pricecard">
       <div class="pc-top">Oferta oficial na Hotmart</div>
@@ -221,8 +228,8 @@ img.photo{display:block;width:100%;object-fit:cover}
     <p class="sec-sub">Acabamento liso, bico definido e cobertura que não escorre: técnica de confeitaria profissional, ensinada passo a passo.</p>
     <div class="gallery">
       <figure>
-        <img class="photo" src="https://images.pexels.com/photos/3992365/pexels-photo-3992365.jpeg?auto=compress&w=1260&h=750&dpr=1" alt="Mãos decorando bolo com saco de confeitar e bico" loading="lazy">
-        <figcaption><strong>Chantininho no ponto</strong>Bico definido e rosetas firmes, sem derreter.</figcaption>
+        <img class="photo" src="https://images.pexels.com/photos/18613261/pexels-photo-18613261/free-photo-of-hands-of-a-woman-decorating-a-cake.jpeg?auto=compress&w=1260&h=750&dpr=1" alt="Mãos decorando bolo de chocolate com morangos frescos" loading="lazy">
+        <figcaption><strong>Decoração e acabamento</strong>Frutas, chocolate e o toque final que encanta a cliente.</figcaption>
       </figure>
       <figure>
         <img class="photo" src="https://images.pexels.com/photos/7525159/pexels-photo-7525159.jpeg?auto=compress&w=1260&h=750&dpr=1" alt="Confeiteira espalhando cobertura de chocolate sobre o bolo" loading="lazy">
@@ -285,9 +292,14 @@ img.photo{display:block;width:100%;object-fit:cover}
 
 <section>
   <div class="wrap teacher">
-    <div class="teacher-photo">
-      <img class="photo" src="https://images.pexels.com/photos/27469964/pexels-photo-27469964/free-photo-of-a-woman-is-cutting-a-pink-cake.jpeg?auto=compress&w=1260&h=750&dpr=1" alt="Bolo rosa elegante decorado sobre a mesa" loading="lazy">
-      <div class="chip"><div class="nm">Marrara Bortoloti</div><div class="rl">Confeiteira e empreendedora digital · 9 anos de experiência</div></div>
+    <div class="teacher-panel">
+      <div class="big">9 ANOS</div>
+      <div class="sub">de experiência em confeitaria e ensino</div>
+      <div class="mini-stats">
+        <div><strong>22</strong><span>módulos</span></div>
+        <div><strong>+300</strong><span>videoaulas</span></div>
+        <div><strong>+7.500</strong><span>alunas</span></div>
+      </div>
     </div>
     <div>
       <h2>Aprenda com quem <em>vive de confeitaria</em></h2>
@@ -355,7 +367,7 @@ img.photo{display:block;width:100%;object-fit:cover}
     <p><strong>R Costa Plus</strong> — página de divulgação. Somos afiliados do curso Escola de Bolo 3.0: ao comprar pelo link desta página, recebemos uma comissão da Hotmart, sem nenhum custo extra para você.</p>
     <p>A venda, o pagamento, o acesso ao curso e o suporte ao aluno são de responsabilidade da produtora Marrara Bortoloti e da Hotmart. Preço, condições e conteúdo descritos conforme a página oficial do produto na Hotmart, consultada em 17/12/2026 — em caso de divergência, vale o que estiver no checkout oficial.</p>
     <p>Resultados na confeitaria dependem de prática e dedicação de cada aluna; esta página não promete renda nem resultado garantido.</p>
-    <p>Fotos ilustrativas do ofício de confeitaria: SHVETS production, cottonbro studio e Larysa Stratiichuk, via Pexels (uso gratuito).</p>
+    <p>Fotos ilustrativas do ofício de confeitaria: SHVETS production, cottonbro studio e Anete Lusina, via Pexels (uso gratuito).</p>
   </div>
 </footer>
 
