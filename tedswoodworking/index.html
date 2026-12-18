@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TedsWoodworking — 16,000 Woodworking Plans | R Costa Plus</title>
+<meta name="description" content="16,000 step-by-step woodworking plans with exact cut lists, materials lists and detailed diagrams. Built and tested before they're published. One-time payment, lifetime access, 60-day guarantee.">
+<style>
+  :root{
+    --ink:#17110B;
+    --coal:#241708;
+    --coal2:#170E04;
+    --cream:#FFF6E9;
+    --paper:#FFFDF8;
+    --wood:#8A5A2B;
+    --amber:#F59E00;
+    --orange:#F96D00;
+    --orange-dark:#C24E00;
+    --line:#F0DFC4;
+    --muted:#6E5B45;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  .serif{font-family:Georgia,'Times New Roman',serif}
+
+  .urgency{background:var(--coal2);color:#FFD9A8;text-align:center;font-size:.86rem;font-weight:600;padding:9px 14px;letter-spacing:.02em}
+  .urgency b{color:var(--amber)}
+
+  header.site{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+  .site-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+  .brand{font-weight:800;letter-spacing:.04em;font-size:.95rem}
+  .brand small{display:block;font-weight:600;color:var(--wood);font-size:.68rem;letter-spacing:.22em}
+  .btn{display:inline-block;background:var(--orange);color:#fff;font-weight:800;text-decoration:none;padding:13px 26px;border-radius:999px;box-shadow:0 6px 18px rgba(249,109,0,.35);transition:transform .15s ease, background .15s ease;text-align:center}
+  .btn:hover{background:var(--orange-dark);transform:translateY(-1px)}
+  .btn.small{padding:9px 18px;font-size:.9rem}
+
+  .hero{padding:52px 0 40px;background:radial-gradient(900px 480px at 85% -10%,#FFE3B3 0%,rgba(255,227,179,0) 60%),var(--cream)}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center}
+  .eyebrow{color:var(--orange-dark);font-weight:800;letter-spacing:.18em;font-size:.74rem;text-transform:uppercase;margin-bottom:14px}
+  h1{font-family:Georgia,serif;font-size:2.65rem;line-height:1.12;font-weight:700}
+  h1 .hl{color:var(--orange-dark)}
+  .hero p.lead{margin:18px 0 8px;font-size:1.13rem;color:#3D2C17}
+  .stars{color:var(--amber);font-size:1.05rem;letter-spacing:.15em;margin:10px 0 2px}
+  .proof{font-size:.92rem;color:var(--muted)}
+  .hero .btn{margin-top:20px;font-size:1.08rem;padding:16px 34px}
+  .micro{margin-top:12px;font-size:.85rem;color:var(--muted)}
+  .hero-photo{position:relative}
+  .hero-photo .frame{border-radius:180px 180px 22px 22px;overflow:hidden;border:6px solid #fff;box-shadow:0 24px 50px rgba(36,23,8,.28)}
+  .hero-photo img{width:100%;height:520px;object-fit:cover}
+  .chip{position:absolute;background:#fff;border-radius:999px;padding:9px 16px;font-weight:800;font-size:.86rem;box-shadow:0 10px 24px rgba(36,23,8,.22);display:flex;align-items:center;gap:8px}
+  .chip .dot{width:9px;height:9px;border-radius:50%;background:var(--orange)}
+  .chip.c1{top:34px;left:-16px}
+  .chip.c2{bottom:38px;right:-10px}
+
+  .numbers{background:var(--coal);color:#FFE9C9}
+  .numbers-in{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+  .numbers div{padding:22px 8px}
+  .numbers b{display:block;font-family:Georgia,serif;font-size:1.9rem;color:#fff}
+  .numbers span{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:#E8C48F}
+
+  section{padding:56px 0}
+  h2{font-family:Georgia,serif;font-size:2rem;line-height:1.2;text-align:center;margin-bottom:8px}
+  .sub{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 34px}
+  .pains{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .pain{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .pain .ico{font-size:1.5rem;margin-bottom:10px}
+  .pain h3{font-size:1.05rem;margin-bottom:6px}
+  .pain p{font-size:.94rem;color:#4A3823}
+
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .gallery figure{border-radius:16px;overflow:hidden;box-shadow:0 12px 28px rgba(36,23,8,.16)}
+  .gallery img{height:250px;width:100%;object-fit:cover}
+  .gallery figcaption{background:var(--paper);padding:11px 14px;font-size:.88rem;font-weight:600}
+
+  .dark{background:var(--coal);color:#F5E7CF}
+  .dark h2{color:#fff}
+  .dark .sub{color:#D9BE93}
+  .pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .pillar{border:1px solid #4A3017;border-radius:16px;padding:24px;background:#2E1D0A}
+  .pillar h3{color:var(--amber);font-size:1.06rem;margin-bottom:6px}
+  .pillar p{font-size:.95rem;color:#EBD9B8}
+
+  .cats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:820px;margin:0 auto}
+  .cat{display:flex;justify-content:space-between;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px;font-weight:600}
+  .cat b{color:var(--orange-dark);font-family:Georgia,serif}
+  .cats-note{text-align:center;margin-top:18px;color:var(--muted);font-size:.94rem}
+
+  .teacher{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:32px}
+  .teacher .panel{background:linear-gradient(150deg,var(--coal) 0%,#3A2410 100%);border-radius:18px;color:#FFE9C9;text-align:center;padding:34px 18px}
+  .teacher .panel .big{font-family:Georgia,serif;font-size:3rem;color:#fff;line-height:1}
+  .teacher .panel .lbl{letter-spacing:.2em;font-size:.72rem;text-transform:uppercase;color:var(--amber);margin:6px 0 20px}
+  .teacher .panel .row{display:flex;justify-content:center;gap:26px;border-top:1px solid #57401F;padding-top:18px}
+  .teacher .panel .row b{display:block;color:#fff;font-size:1.15rem}
+  .teacher .panel .row span{font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:#D9BE93}
+  .teacher h3{font-family:Georgia,serif;font-size:1.5rem;margin-bottom:10px}
+  .teacher p{color:#4A3823;font-size:.98rem;margin-bottom:10px}
+
+  .offer{background:linear-gradient(180deg,var(--cream),#FFE9C9)}
+  .price-card{max-width:560px;margin:0 auto;background:#fff;border-radius:22px;box-shadow:0 24px 50px rgba(36,23,8,.18);overflow:hidden;border:1px solid var(--line)}
+  .price-head{background:var(--coal);color:#fff;text-align:center;padding:22px}
+  .price-head .t{letter-spacing:.16em;font-size:.74rem;text-transform:uppercase;color:var(--amber)}
+  .price-head .p{font-family:Georgia,serif;font-size:2.9rem;line-height:1.05;margin-top:6px}
+  .price-head .per{color:#E8C48F;font-size:.92rem}
+  .anchor{text-align:center;padding:16px 22px 0;font-weight:700;color:var(--orange-dark)}
+  .checks{list-style:none;padding:18px 28px 6px}
+  .checks li{padding:7px 0 7px 30px;position:relative;font-size:.97rem}
+  .checks li::before{content:"✓";position:absolute;left:0;color:var(--orange);font-weight:900}
+  .price-cta{padding:14px 28px 28px;text-align:center}
+  .price-cta .btn{width:100%;font-size:1.12rem;padding:17px}
+  .guarantee{max-width:560px;margin:22px auto 0;display:flex;gap:16px;align-items:center;background:var(--paper);border:1.5px dashed var(--amber);border-radius:16px;padding:18px 22px}
+  .guarantee .seal{flex:0 0 auto;width:74px;height:74px;border-radius:50%;background:var(--amber);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;line-height:1.05;box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 6px var(--amber)}
+  .guarantee .seal b{font-size:1.25rem}
+  .guarantee .seal span{font-size:.58rem;letter-spacing:.1em}
+  .guarantee p{font-size:.93rem;color:#4A3823}
+  .guarantee p b{color:var(--ink)}
+
+  .faq{max-width:760px;margin:0 auto}
+  details{background:var(--paper);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:16px 20px}
+  summary{font-weight:700;cursor:pointer}
+  details p{margin-top:8px;color:#4A3823;font-size:.95rem}
+
+  .final{position:relative;color:#fff;text-align:center;padding:86px 0}
+  .final::before{content:"";position:absolute;inset:0;background:url('https://images.pexels.com/photos/5973919/pexels-photo-5973919.jpeg?auto=compress&w=1600') center/cover no-repeat}
+  .final::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,14,4,.82),rgba(23,14,4,.66))}
+  .final .wrap{position:relative;z-index:2}
+  .final h2{color:#fff;font-size:2.3rem}
+  .final p{color:#F0DDBE;max-width:560px;margin:12px auto 6px}
+  .final .price{font-family:Georgia,serif;font-size:2rem;margin:10px 0 20px}
+  .final .price s{color:#C8A878;font-size:1.3rem}
+
+  footer{background:var(--coal2);color:#C8A878;font-size:.8rem;padding:30px 0 92px}
+  footer p{max-width:820px;margin:0 auto 8px;text-align:center}
+
+  .stickybar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(36,23,8,.12);padding:10px 16px;display:none;align-items:center;justify-content:space-between;gap:12px;z-index:60}
+  .stickybar .sp{font-weight:800}
+  .stickybar .sp small{display:block;font-weight:600;color:var(--muted);font-size:.72rem}
+
+  @media(max-width:820px){
+    .hero-grid,.teacher{grid-template-columns:1fr}
+    .hero-photo img{height:420px}
+    .numbers-in{grid-template-columns:repeat(2,1fr)}
+    .pains,.gallery{grid-template-columns:1fr}
+    .pillars,.cats{grid-template-columns:1fr}
+    h1{font-size:2.1rem}
+    .stickybar{display:flex}
+    .chip.c1{left:6px}.chip.c2{right:6px}
+  }
+</style>
+</head>
+<body>
+
+<div class="urgency">Instant download &nbsp;•&nbsp; Lifetime access &nbsp;•&nbsp; <b>60-day money-back guarantee</b></div>
+
+<header class="site">
+  <div class="wrap site-in">
+    <div class="brand">R COSTA PLUS<small>WOODWORKING PICKS</small></div>
+    <a class="btn small" href="#offer">Get the Plans</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">TedsWoodworking — The Complete Plan Library</div>
+      <h1>Build it right the <span class="hl">first time</span> — with plans that don't leave you guessing.</h1>
+      <p class="lead">16,000 step-by-step woodworking plans with exact cut lists, full materials lists and detailed diagrams — so you spend your weekends <b>building</b>, not hunting for a plan that works.</p>
+      <div class="stars">★★★★★</div>
+      <p class="proof">From Ted McGrath — master woodworker and educator with 25 years of hands-on teaching.</p>
+      <a class="btn" href="#offer">Show me the plans →</a>
+      <p class="micro">One-time payment • Instant access • Yours for life</p>
+    </div>
+    <div class="hero-photo">
+      <div class="frame"><img src="https://images.pexels.com/photos/5711703/pexels-photo-5711703.jpeg?auto=compress&w=1000" alt="Woodworker planing a board in a workshop"></div>
+      <div class="chip c1"><span class="dot"></span>16,000+ plans</div>
+      <div class="chip c2"><span class="dot"></span>Built &amp; tested first</div>
+    </div>
+  </div>
+</div>
+
+<div class="numbers">
+  <div class="wrap numbers-in">
+    <div><b>16,000+</b><span>Complete plans</span></div>
+    <div><b>10</b><span>Categories</span></div>
+    <div><b>25</b><span>Years teaching</span></div>
+    <div><b>60 days</b><span>Guarantee</span></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Sound familiar?</h2>
+    <p class="sub">Most woodworkers don't quit because of talent or tools. They quit because of bad plans.</p>
+    <div class="pains">
+      <div class="pain"><div class="ico">📐</div><h3>Measurements that don't match</h3><p>You follow the diagram exactly — and the joint still won't close. A 1/16" error on paper becomes wasted lumber on your bench.</p></div>
+      <div class="pain"><div class="ico">🕳️</div><h3>Steps that skip the hard part</h3><p>"Cut the side panels" jumps straight to "attach the face frame" — with nothing in between. That's not a plan, that's a photo with ambition.</p></div>
+      <div class="pain"><div class="ico">🗓️</div><h3>Weekends lost searching</h3><p>More time hunting for a decent plan than actually building — and the project sits half-finished in the garage for months.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="gallery">
+      <figure><img src="https://images.pexels.com/photos/5973968/pexels-photo-5973968.jpeg?auto=compress&w=900" alt="Hands measuring a board with precision"><figcaption>Every measurement verified in a real workshop</figcaption></figure>
+      <figure><img src="https://images.pexels.com/photos/5805485/pexels-photo-5805485.jpeg?auto=compress&w=900" alt="Woodworking plans and tools laid out on a desk"><figcaption>Plans, diagrams and tools — laid out step by step</figcaption></figure>
+      <figure><img src="https://images.pexels.com/photos/10256517/pexels-photo-10256517.jpeg?auto=compress&w=900" alt="Hands carving wood with care"><figcaption>From first cut to final finish</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <h2>Why these plans actually work</h2>
+    <p class="sub">Every plan in this library was built in a real workshop before it was ever written down.</p>
+    <div class="pillars">
+      <div class="pillar"><h3>1. Built &amp; tested first</h3><p>Draft it, build it, test every joint, verify every measurement. If a step confuses a beginner, it gets rewritten — in their shop, not yours.</p></div>
+      <div class="pillar"><h3>2. Every cut listed</h3><p>Exact cut lists and complete materials lists for every project, so you buy exactly what you need — nothing more, no return trips.</p></div>
+      <div class="pillar"><h3>3. Real diagrams</h3><p>Detailed schematics that show how to get there, not just what the finished piece looks like. Step one leads to step two leads to done.</p></div>
+      <div class="pillar"><h3>4. Any shop, any level</h3><p>First saw or thirty years of experience, garage or full workshop — the plans are written to be followed, not interpreted.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What will you build first?</h2>
+    <p class="sub">A partial list of the 16,000 plans inside — every category, from a cutting board to a full shed.</p>
+    <div class="cats">
+      <div class="cat">🪑 Furniture <b>2,650+</b></div>
+      <div class="cat">🌿 Outdoor &amp; Garden <b>2,150+</b></div>
+      <div class="cat">🔧 Workshop &amp; Tools <b>1,850+</b></div>
+      <div class="cat">🏠 Buildings &amp; Shelters <b>1,700+</b></div>
+      <div class="cat">🎨 Home Decor <b>1,650+</b></div>
+      <div class="cat">⭐ Specialty &amp; More <b>1,500+</b></div>
+      <div class="cat">📦 Storage &amp; Organization <b>1,400+</b></div>
+      <div class="cat">🍽 Kitchen &amp; Dining <b>1,250+</b></div>
+      <div class="cat">🧸 Kids &amp; Recreation <b>1,100+</b></div>
+      <div class="cat">🐾 Animal &amp; Pet <b>800+</b></div>
+    </div>
+    <p class="cats-note">Plus: 5–8 brand-new plans are built and added to your library <b>every month — free, for life</b>. Need something specific? Members can request a custom plan.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="teacher">
+      <div class="panel">
+        <div class="big">25</div>
+        <div class="lbl">Years teaching woodworking</div>
+        <div class="row">
+          <div><b>4,000+</b><span>Students taught</span></div>
+          <div><b>12</b><span>Builders on the team</span></div>
+          <div><b>AWI</b><span>Member</span></div>
+        </div>
+      </div>
+      <div>
+        <h3>Meet Ted "Woody" McGrath</h3>
+        <p>Ted is a master woodworker, educator and trainer who has taught hands-on workshop classes to over 4,000 students. TedsWoodworking started with one frustrating plan he rewrote from scratch in 1989 — and nobody in his next class got stuck.</p>
+        <p>Today a full-time team of twelve designs, builds and tests every plan before it reaches your library. If a weekend hobbyist with a basic table saw can't follow it, the plan isn't finished.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="offer" id="offer">
+  <div class="wrap">
+    <h2>Get the complete library</h2>
+    <p class="sub">One payment. Every plan. Yours for life — including all future monthly additions.</p>
+    <div class="price-card">
+      <div class="price-head">
+        <div class="t">TedsWoodworking — Full Access</div>
+        <div class="p">$67</div>
+        <div class="per">one-time payment • no recurring fees</div>
+      </div>
+      <p class="anchor">Less than one wasted sheet of plywood — and one lost weekend.</p>
+      <ul class="checks">
+        <li><b>16,000+ woodworking plans</b>, ready to download</li>
+        <li>Step-by-step instructions with detailed diagrams</li>
+        <li>Exact cut lists &amp; complete materials lists</li>
+        <li>All 10 categories — furniture to sheds to small crafts</li>
+        <li>New plans added monthly, free for life</li>
+        <li>Custom plan requests inside the members area</li>
+        <li>Instant access, works on any device</li>
+      </ul>
+      <div class="price-cta">
+        <a class="btn" href="https://hop.clickbank.net/?affiliate=rcostaplus&vendor=tedsplans">Get instant access →</a>
+        <p class="micro">Secure checkout via ClickBank • 60-day money-back guarantee</p>
+      </div>
+    </div>
+    <div class="guarantee">
+      <div class="seal"><b>60</b><span>DAYS</span></div>
+      <p><b>Build with total peace of mind.</b> If TedsWoodworking isn't for you, you have a full 60 days to ask for a refund — handled by ClickBank, the retailer. No hassle, no hard feelings.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Questions, answered</h2>
+    <p class="sub">The things woodworkers ask before joining.</p>
+    <div class="faq">
+      <details><summary>I'm a beginner. Will I be able to follow these plans?</summary><p>Yes — that's exactly who they're written for. Every plan was tested with the rule that a weekend hobbyist with basic tools must be able to follow it step by step. Experienced builders use the same library for advanced projects.</p></details>
+      <details><summary>Do I need a big workshop or expensive tools?</summary><p>No. Many projects need only basic tools and a garage corner, and every plan includes a complete materials and tools list up front, so you know exactly what's required before you start.</p></details>
+      <details><summary>How do I get the plans?</summary><p>Instantly. After checkout you get access to the members area, where all 16,000+ plans are organized by category and ready to download and print. New monthly plans appear there automatically.</p></details>
+      <details><summary>Is it really a one-time payment?</summary><p>Yes — $67 once for lifetime access to the library, including monthly additions. There are no recurring fees for the plan library.</p></details>
+      <details><summary>What if it doesn't work out for me?</summary><p>You're covered by a 60-day money-back guarantee. Refunds are processed through ClickBank, the retailer of this product — just contact their support with your receipt.</p></details>
+    </div>
+  </div>
+</section>
+
+<div class="final">
+  <div class="wrap">
+    <h2>Your next project is already planned.</h2>
+    <p>Pick a plan, start cutting, and follow it straight to the finish line — this weekend, not someday.</p>
+    <div class="price">$67 <span style="font-size:1rem;color:#F0DDBE">one-time • lifetime access</span></div>
+    <a class="btn" href="https://hop.clickbank.net/?affiliate=rcostaplus&vendor=tedsplans" style="font-size:1.1rem;padding:17px 38px">Get TedsWoodworking →</a>
+    <p class="micro" style="color:#D9BE93">60-day money-back guarantee via ClickBank</p>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p><b>Affiliate disclosure:</b> R Costa Plus is an affiliate of TedsWoodworking. If you buy through the links on this page, we may earn a commission at no extra cost to you. This page is an independent affiliate presentation; product details, prices and availability are confirmed on the official checkout page.</p>
+    <p>ClickBank is the retailer of this product. ClickBank's role as retailer does not constitute an endorsement, approval or review of this product or any claim, statement or opinion used in promotion of this product.</p>
+    <p>Workshop photos are illustrative (Pexels: Anna Shvets, Ono Kosuki, Athena Sandrini, Diego F. Parra). Project counts and category figures are the maker's published figures.</p>
+    <p>© R Costa Plus — rcostaplus.com.br</p>
+  </div>
+</footer>
+
+<div class="stickybar">
+  <div class="sp">$67<small>one-time • lifetime access</small></div>
+  <a class="btn small" href="https://hop.clickbank.net/?affiliate=rcostaplus&vendor=tedsplans">Get the Plans</a>
+</div>
+
+</body>
+</html>
