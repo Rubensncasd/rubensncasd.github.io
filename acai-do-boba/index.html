@@ -310,7 +310,7 @@
           else if (n) linhas.push("Meu nome/negócio: " + n + " (" + tipo.value + ").");
           else linhas.push("Meu negócio é uma " + tipo.value + ".");
           if (c) linhas.push("Minha cidade: " + c + ".");
-          if (q) linhas.push("Quantidade que pretendo comprar: " + q + ".");
+          if (q) linhas.push("Quantidade que pretendo comprar: " + q + (/litro/i.test(q) ? "" : " litros") + ".");
           linhas.push("Pode me passar os tamanhos, os valores e como funciona a entrega? Obrigado!");
           return linhas.join("\n");
         }
