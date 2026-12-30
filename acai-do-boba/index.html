@@ -257,11 +257,11 @@
                     <option value="consumo">Consumo em casa (uso próprio)</option>
                   </select>
                 </label>
-                <label class="campo">Sua cidade
+                <label class="campo">Local
                   <input type="text" id="f-cidade" placeholder="Ex.: Tutóia" />
                 </label>
                 <label class="campo">Quantidade que você quer (em litros)
-                  <input type="text" id="f-qtd" placeholder="Ex.: 10 litros por semana" />
+                  <input type="text" id="f-qtd" placeholder="Ex.: 5" />
                 </label>
                 <a class="botao botao-verde" id="btn-whatsapp" href="https://wa.me/559891023308" target="_blank" rel="noopener">Enviar o pedido no WhatsApp</a>
                 <p class="aviso-copia" id="aviso-pedido" role="status">O WhatsApp abre com a mensagem já preenchida — é só confirmar o envio.</p>
@@ -309,9 +309,19 @@
           }
           else if (n) linhas.push("Meu nome/negócio: " + n + " (" + tipo.value + ").");
           else linhas.push("Meu negócio é uma " + tipo.value + ".");
-          if (c) linhas.push("Minha cidade: " + c + ".");
-          if (q) linhas.push("Quantidade que pretendo comprar: " + q + (/litro/i.test(q) ? "" : " litros") + ".");
-          linhas.push("Pode me passar os tamanhos, os valores e como funciona a entrega? Obrigado!");
+          if (c) linhas.push("Local: " + c + ".");
+          if (q) {
+            var qtdTxt = q;
+            if (!/litro/i.test(q)) {
+              if (/^\d+([.,]\d+)?$/.test(q)) {
+                qtdTxt = q + (parseFloat(q.replace(",", ".")) === 1 ? " litro" : " litros");
+              } else if (/\d$/.test(q)) {
+                qtdTxt = q + " litros";
+              }
+            }
+            linhas.push("Quantidade que pretendo comprar: " + qtdTxt + ".");
+          }
+          linhas.push("Pode me passar o valor do litro e como funciona a entrega? Obrigado!");
           return linhas.join("\n");
         }
         var btnWhats = document.getElementById("btn-whatsapp");
