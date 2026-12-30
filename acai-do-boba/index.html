@@ -238,7 +238,7 @@
       <section id="pedido" style="padding-top:0">
         <div class="largura">
           <h2 class="titulo-secao">Faça o seu <span class="roxo">pedido</span></h2>
-          <p class="subtitulo">Preencha os campos e a mensagem sai pronta: é só copiar e enviar no atendimento do Açaí do Boba. Valores e entrega são combinados na conversa, conforme a quantidade do seu pedido.</p>
+          <p class="subtitulo">Preencha os campos e a mensagem sai pronta: ao clicar no botão, o seu pedido cai direto no WhatsApp do Açaí do Boba, já escrito — é só enviar. Valores e entrega são combinados na conversa, conforme a quantidade do seu pedido.</p>
 
           <div class="painel" style="margin-top:2rem">
             <div class="grade-form">
@@ -263,8 +263,8 @@
                 <label class="campo">Quantidade que você quer (em quilos)
                   <input type="text" id="f-qtd" placeholder="Ex.: 10 kg por semana" />
                 </label>
-                <button class="botao botao-verde" type="button" id="btn-copiar-pedido">Copiar a mensagem do pedido</button>
-                <p class="aviso-copia" id="aviso-pedido" role="status"></p>
+                <a class="botao botao-verde" id="btn-whatsapp" href="https://wa.me/559891023308" target="_blank" rel="noopener">Enviar o pedido no WhatsApp</a>
+                <p class="aviso-copia" id="aviso-pedido" role="status">O WhatsApp abre com a mensagem já preenchida — é só confirmar o envio.</p>
               </form>
               <div>
                 <p style="font-weight:800; margin-bottom:.5rem">Sua mensagem:</p>
@@ -314,36 +314,17 @@
           linhas.push("Pode me passar os tamanhos, os valores e como funciona a entrega? Obrigado!");
           return linhas.join("\n");
         }
-        function atualizar() { previa.textContent = montarMensagem(); }
+        var btnWhats = document.getElementById("btn-whatsapp");
+        function atualizar() {
+          var mensagem = montarMensagem();
+          previa.textContent = mensagem;
+          btnWhats.href = "https://wa.me/559891023308?text=" + encodeURIComponent(mensagem);
+        }
         [nome, tipo, cidade, qtd].forEach(function (el) {
           el.addEventListener("input", atualizar);
           el.addEventListener("change", atualizar);
         });
         atualizar();
-
-        function copiar(texto, avisoEl, msgOk) {
-          function feito() {
-            avisoEl.textContent = msgOk;
-            setTimeout(function () { avisoEl.textContent = ""; }, 4000);
-          }
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(texto).then(feito, function () { copiaManual(); });
-          } else { copiaManual(); }
-          function copiaManual() {
-            var ta = document.createElement("textarea");
-            ta.value = texto;
-            ta.style.position = "fixed"; ta.style.opacity = "0";
-            document.body.appendChild(ta);
-            ta.select();
-            try { document.execCommand("copy"); feito(); }
-            catch (e) { avisoEl.textContent = "Não foi possível copiar automaticamente — selecione o texto e copie manualmente."; }
-            document.body.removeChild(ta);
-          }
-        }
-
-        document.getElementById("btn-copiar-pedido").addEventListener("click", function () {
-          copiar(montarMensagem(), document.getElementById("aviso-pedido"), "Mensagem copiada! Agora é só colar no atendimento do Açaí do Boba.");
-        });
       })();
     </script>
   </body>
