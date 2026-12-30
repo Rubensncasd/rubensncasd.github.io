@@ -9,7 +9,7 @@
     <meta name="description" content="Açaí do Boba: açaí puro e pronto, para o seu negócio revender e para consumo em casa, em Tutóia. Veja o produto e faça o seu pedido." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Titan+One&display=swap" rel="stylesheet" />
     <style>
       button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
       body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
@@ -66,11 +66,14 @@
         background: color-mix(in srgb, var(--roxo-950) 92%, transparent);
         backdrop-filter: blur(8px);
       }
-      .topo .largura { display: flex; align-items: center; gap: 1rem; padding-block: .55rem; }
-      .topo .marca { color: var(--creme); font-size: 1.35rem; font-weight: 800; letter-spacing: .2px; white-space: nowrap; }
+      .topo .largura { display: flex; align-items: center; justify-content: center; padding-block: .85rem; }
+      .topo .marca {
+        font-family: "Titan One", "Baloo 2", sans-serif; font-weight: 400;
+        color: var(--creme); font-size: clamp(1.9rem, 5.5vw, 2.7rem); letter-spacing: .03em;
+        white-space: nowrap; line-height: 1; text-align: center;
+        text-shadow: 0 3px 0 rgba(0,0,0,.28), 0 10px 28px rgba(255,210,63,.28);
+      }
       .topo .marca em { color: var(--amarelo); font-style: normal; }
-      .topo .botao { margin-left: auto; }
-      @media (max-width: 640px) { .topo .marca { font-size: 1.15rem; } }
 
       /* ---------- botões ---------- */
       .botao {
@@ -177,7 +180,6 @@
     <header class="topo">
       <div class="largura">
         <span class="marca">Açaí do <em>Boba</em></span>
-        <a class="botao botao-amarelo" href="#pedido">Fazer pedido</a>
       </div>
     </header>
 
